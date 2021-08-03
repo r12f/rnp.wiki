@@ -15,20 +15,28 @@ choco install rnp-cli
 
 ## Install on ubuntu via apt
 
-Before using apt to install Rnp, we need to add the deb source list first.
+Before using apt to install Rnp, we need to add our deb source list first.
 
 ```bash
 echo "deb [trusted=yes] https://repo.r12f.com/apt/ /" > ~/r12f.list
 sudo mv ~/r12f.list /etc/apt/sources.list.d
+```
+
+Then update the source list.
+
+```bash
 sudo apt update
 ```
 
 Once it is done, we can use apt to get Rnp installed.
-```
+
+```bash
 sudo apt install rnp
 ```
 
 ## Install via crate.io
+
+If you have rust installed on your machine, you can also install directly by getting the crate and compile by yourself.
 
 ```bash
 cargo install rnp
