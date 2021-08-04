@@ -1,3 +1,5 @@
+We currently support multiple ways for installing Rnp.
+
 # Install by downloading the binary package from Github releases
 The latest release of Rnp can be found here: https://github.com/r12f/rnp/releases.
 
@@ -11,6 +13,12 @@ If you prefer to install via package managements, we current support 3 different
 
 ```
 choco install rnp-cli
+```
+
+## Install on windows via winget
+
+```
+winget install rnp
 ```
 
 ## Install on ubuntu via apt
@@ -34,7 +42,7 @@ Once it is done, we can use apt to get Rnp installed.
 sudo apt install rnp
 ```
 
-## Install via crate.io
+# Install via crate.io
 
 If you have rust installed on your machine, you can also install directly by getting the crate and compile by yourself.
 
