@@ -14,11 +14,30 @@ If you prefer to install via package managements, we current support the followi
 
 ### 2.1. Via chocolatey on windows
 
+[![Chocolatey Version](https://img.shields.io/chocolatey/v/rnp-cli?color=blue&label=choco%20install%20rnp-cli&style=flat-square)](https://community.chocolatey.org/packages/rnp-cli)
+
+Chocolatey is one of the most popular package management for installing softwares on windows, if not the most. But it doesn’t come with windows and needs to be installed. If you like to use it to manage your softwares, please follow [their installation instructions](https://chocolatey.org/install) to install it first.
+
+Once it is done, we can run the following command to install Rnp:
+
 ```cmd
 choco install rnp-cli
 ```
 
 ### 2.2. Via winget on windows
+
+[![winget](https://img.shields.io/static/v1?style=flat-square&label=winget%20install%20rnp&message=winget&color=blue)](https://github.com/r12f/rnp/wiki/Install-Rnp#22-via-winget-on-windows)
+
+Winget is another package management which is created and managed by Microsoft. Although it sounds official, but it also needs to be installed. Winget can be installed via windows store or downloading their msix package from their github releases. For detailed instructions, please follow their doc here: [Installing the client](https://github.com/microsoft/winget-cli#installing-the-client).
+
+There is an undocumented way to install winget, if you prefer to use script:
+
+```powershell
+iwr <github-release-url>
+Add-AppxPackage .\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle
+```
+
+Once it is done, we can run the following command to install Rnp:
 
 ```cmd
 winget install rnp
