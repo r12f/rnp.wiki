@@ -4,6 +4,8 @@ We currently support multiple ways for installing Rnp.
 
 ## 1. Download the binary package from Github releases
 
+[![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/r12f/rnp?color=blue&label=github%20release&style=flat-square)](https://github.com/r12f/rnp/releases)
+
 The latest release of Rnp can be found here: <https://github.com/r12f/rnp/releases>.
 
 Rnp has almost no external dll/lib dependencies other than C runtime, so we can simply download the binary package and unpack it to use.
@@ -45,6 +47,8 @@ winget install rnp
 
 ### 2.3. Via apt on linux
 
+[![apt/deb](https://img.shields.io/static/v1?style=flat-square&label=apt%20install%20rnp&message=https%3A%2F%2Frepo.r12f.com%2Fapt&color=blue)](https://github.com/r12f/rnp/wiki/Install-Rnp#23-via-apt-on-linux)
+
 Before using apt to install Rnp, we need to add our deb source list first.
 
 ```bash
@@ -67,6 +71,8 @@ sudo apt-get install rnp
 ```
 
 ## 3. Install via crate.io
+
+[![Crates.io](https://img.shields.io/crates/v/rnp?color=blue&style=flat-square&label=cargo%20install%20rnp)](https://crates.io/crates/rnp)
 
 If you have rust installed on your machine, you can also install directly by getting the crate and compile by yourself.
 
