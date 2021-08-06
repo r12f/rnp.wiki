@@ -32,7 +32,7 @@ choco install rnp-cli
 
 Winget is another package management which is created and managed by Microsoft. Although it sounds official, but it also needs to be installed. Winget can be installed via windows store or downloading their msix package from their github releases. For detailed instructions, please follow their doc here: [Installing the client](https://github.com/microsoft/winget-cli#installing-the-client).
 
-There is an undocumented way to install winget, if you prefer to use script:
+There is an undocumented way to install winget, if you prefer to use script (powershell):
 
 ```powershell
 iwr https://github.com/microsoft/winget-cli/releases/download/v1.0.11692/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle -OutFile Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle
