@@ -6,11 +6,13 @@ Thanks a lot in being interested in this project and all contributions are welco
 
 We use Github issues to track and discuss all the issues: <https://github.com/r12f/rnp/issues>.
 
-Before making the pull request, it is always great to open an issue there to discuss. We appreciate your changes and time very much, so it will be great to have everyone on the same page before actually doing the work.
+Before making a pull request, it is always great to open an issue to discuss first. It might help saving a lot of efforts.
 
 ## Pull request
 
-To submit changes to the repo, please make a pull request for review. And after a pull request is submitted, unless it is a pure documentation change, the automatic build will kick in and validate the changes. Please make sure it passes.
+To submit changes to the repo, please make a pull request for review. 
+
+After a pull request is submitted, unless it is a pure documentation change, the automatic build will kick in and validate the changes. Please make sure it passes.
 
 ## How to build
 
