@@ -33,7 +33,7 @@ Winget is another package management which is created and managed by Microsoft. 
 There is an undocumented way to install winget, if you prefer to use script:
 
 ```powershell
-iwr <github-release-url>
+iwr https://github.com/microsoft/winget-cli/releases/download/v1.0.11692/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle -OutFile Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle
 Add-AppxPackage .\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle
 ```
 
