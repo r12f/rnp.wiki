@@ -30,6 +30,8 @@ choco install rnp-cli
 
 #### 2.1.2. From project feed
 
+[![rnp-cli package in rnp-choco feed in Azure Artifacts](https://riff.feeds.visualstudio.com/f012db2f-e386-47e8-acde-e33f18034044/_apis/public/Packaging/Feeds/684a58de-b1ff-4264-bb09-57dea6e4c22b/Packages/8996c5f5-2eac-4b82-8342-e55568433ab0/Badge)](https://riff.visualstudio.com/rnp/_packaging?_a=package&feed=684a58de-b1ff-4264-bb09-57dea6e4c22b&package=8996c5f5-2eac-4b82-8342-e55568433ab0&preferRelease=true)
+
 Releasing to chocolatey might get delayed due to moderation (Not complain here, they are doing really good job!). If you trust us and like to always get the latest released build, you could add our release feed to your chocolatey source to download the new version.
 
 ```cmd
