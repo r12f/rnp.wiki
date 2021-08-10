@@ -16,11 +16,27 @@ If you prefer to install via package managements, we current support the followi
 
 ### 2.1. Via chocolatey on windows
 
+#### 2.1.1. From official feed
+
 [![Chocolatey Version](https://img.shields.io/chocolatey/v/rnp-cli?color=blue&label=choco%20install%20rnp-cli&style=flat-square)](https://community.chocolatey.org/packages/rnp-cli)
 
 Chocolatey is one of the most popular package management for installing softwares on windows, if not the most. But it doesn’t come with windows and needs to be installed. If you like to use it to manage your softwares, please follow [their installation instructions](https://chocolatey.org/install) to install it first.
 
 Once it is done, we can run the following command to install Rnp:
+
+```cmd
+choco install rnp-cli
+```
+
+#### 2.1.2. From project feed
+
+Releasing to chocolatey might get delayed due to moderation (Not complain here, they are doing really good job!). If you trust us and like to always get the latest released build, you could add our release feed to your chocolatey source to download the new version.
+
+```cmd
+choco source add -n=rnp-choco -s="https://riff.pkgs.visualstudio.com/rnp/_packaging/rnp-choco/nuget/v2"
+```
+
+Then we can use the exact same command to install it:
 
 ```cmd
 choco install rnp-cli
